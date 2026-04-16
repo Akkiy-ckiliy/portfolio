@@ -25,8 +25,8 @@ const techStack = [
   "Python",
   "Django",
   "C",
-  "Tailwind CSS",
   "Gemini",
+  "Tailwind CSS",
 ];
 
 const interestedTech = [
@@ -38,30 +38,30 @@ const interestedTech = [
   "C++",
   "Hardware",
   "XR",
-  "Human Augmentation",
+  "Brainwave Interface",
 ];
 
 const featuredRepos = [
   {
     name: "Basics",
     description:
-      "いろんなプログラミング言語の裏側で行われている処理を深掘りして学んでいるリポジトリ。",
+      "TypeScriptでプログラミング言語の内部処理を深掘りした学習プロジェクトです。",
     tech: "TypeScript",
     href: "https://github.com/Akkiy-ckiliy/Basics",
   },
   {
-    name: "bulletin-board-frontend",
+    name: "Piscine学習成果物",
     description:
-      "掲示板アプリのフロントエンド実装。UI設計とフロントの実装力が伝わる構成です。",
-    tech: "TypeScript / Frontend",
-    href: "https://github.com/Akkiy-ckiliy/bulletin-board-frontend",
+      "42TokyoのPiscineで取り組んだ課題とプロジェクトを集約した成果物です。",
+    tech: "C / 学習成果",
+    href: "https://github.com/Akkiy-ckiliy",
   },
   {
-    name: "bulletin-board-backend",
+    name: "bingo-roulette",
     description:
-      "掲示板アプリのバックエンド実装。フロントだけでなくAPI側も触れることを示せます。",
-    tech: "TypeScript / Backend",
-    href: "https://github.com/Akkiy-ckiliy/bulletin-board-backend",
+      "TypeScriptで実装したビンゴルーレットアプリ。Webアプリの設計・実装力を示します。",
+    tech: "TypeScript",
+    href: "https://github.com/Akkiy-ckiliy/bingo-roulette",
   },
 ];
 
@@ -220,6 +220,9 @@ export default function Home() {
                   />
                 ))}
               </div>
+              <p className="mt-4 text-sm leading-6 text-slate-600">
+                各リポジトリの詳細は GitHub でご確認ください。実装内容や成果物を随時更新しています。
+              </p>
 
               <div className="mt-6 grid gap-4 md:grid-cols-3">
                 <InfoChip label="Public Repos" value="12 repositories" />
@@ -273,9 +276,9 @@ export default function Home() {
 
   return (
     <main className="relative min-h-screen overflow-hidden px-6 py-8 md:px-10 md:py-12">
-      <div className="absolute inset-0 -z-20 bg-gradient-to-br from-sky-200 via-cyan-100 to-violet-200" />
-      <div className="absolute left-[-8rem] top-[-5rem] -z-10 h-72 w-72 rounded-full bg-cyan-300/40 blur-3xl animate-wave" />
-      <div className="absolute bottom-[-6rem] right-[-4rem] -z-10 h-80 w-80 rounded-full bg-blue-300/40 blur-3xl animate-wave animation-delay-2000" />
+      <div className="absolute inset-0 -z-20 bg-linear-to-br from-sky-200 via-cyan-100 to-violet-200" />
+      <div className="absolute -left-32 -top-20 -z-10 h-72 w-72 rounded-full bg-cyan-300/40 blur-3xl animate-wave" />
+      <div className="absolute -bottom-24 -right-16 -z-10 h-80 w-80 rounded-full bg-blue-300/40 blur-3xl animate-wave animation-delay-2000" />
       <div className="pointer-events-none absolute inset-x-0 top-10 -z-10 text-center text-[18vw] font-black tracking-[0.25em] text-white/20">
         CKILLIY
       </div>
@@ -286,13 +289,13 @@ export default function Home() {
         transition={{ duration: 0.8 }}
         className="mx-auto flex w-full max-w-6xl flex-col gap-8"
       >
-        <section className="rounded-[2rem] border border-white/60 bg-white/35 p-6 shadow-xl shadow-cyan-950/10 backdrop-blur-2xl md:p-8">
+        <section className="rounded-4xl border border-white/60 bg-white/35 p-6 shadow-xl shadow-cyan-950/10 backdrop-blur-2xl md:p-8">
           <div className="grid items-center gap-8 md:grid-cols-[240px_1fr]">
             <div className="mx-auto">
               <Image
                 src={ckilliy}
                 alt="Akkiy profile image"
-                className="h-56 w-56 rounded-[2rem] object-cover shadow-lg"
+                className="h-56 w-56 rounded-4xl object-cover shadow-lg"
                 priority
               />
             </div>
@@ -305,15 +308,18 @@ export default function Home() {
                 Akkiy / ckilliy
               </h1>
               <p className="mt-4 max-w-3xl text-base leading-7 text-slate-700 md:text-lg">
-                Web開発の実務経験を積みながら、42Tokyoやコミュニティ活動を通じて
-                学びを広げている学生エンジニアです。React / Next.js を実務で扱いながら、
-                低レイヤーやXR、人間拡張、ハードウェア領域にも関心を持って継続的に学んでいます。
+                大学2年生で、大学ではPythonとDjangoを学び、Web系インターンでTypeScriptの開発経験を積んできました。
+                React / Next.jsは実務経験があり、NestJSを使ったバックエンド開発にも取り組んでいます。
+              </p>
+              <p className="mt-4 max-w-3xl text-base leading-7 text-slate-700 md:text-lg">
+                42Tokyoでは約4週間のPiscineを修了し、本科生としてC言語を中心に学習中です。
+                XRや人間拡張、ハードウェア系の技術を含む新しい領域にも積極的に興味を広げています。
               </p>
 
               <div className="mt-6 grid gap-3 sm:grid-cols-3">
                 <InfoChip label="所属" value="大学2年生 / 42Tokyo 本科生" />
-                <InfoChip label="実務" value="React / Next.js 使用経験あり" />
-                <InfoChip label="関心" value="XR・脳波・新規デバイス" />
+                <InfoChip label="経験" value="React / Next.js / NestJS / Django" />
+                <InfoChip label="志向" value="XR・脳波・新デバイス開発" />
               </div>
 
               <div className="mt-4 grid gap-3 sm:grid-cols-3">
@@ -373,7 +379,7 @@ export default function Home() {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.35 }}
-          className="rounded-[2rem] border border-white/60 bg-white/35 p-6 shadow-xl shadow-cyan-950/10 backdrop-blur-2xl md:p-8"
+          className="rounded-4xl border border-white/60 bg-white/35 p-6 shadow-xl shadow-cyan-950/10 backdrop-blur-2xl md:p-8"
         >
           {renderSection()}
         </motion.section>
